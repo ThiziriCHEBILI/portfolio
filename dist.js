@@ -9,7 +9,7 @@ function writeDist(html) {
 
   fs.writeFileSync(path.join(distDir, "index.html"), html);
   fs.copyFileSync(
-    path.join(__dirname, "style", "style.css"),
+    path.join(__dirname, "style.css"),
     path.join(distDir, "style.css"),
   );
 

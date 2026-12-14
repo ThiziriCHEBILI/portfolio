@@ -38,8 +38,8 @@ let html = readTextFile(path.join(__dirname, "index.html"));
 
 // 2. Remplir les trous
 html = html
-  .replaceAll("{{NOM}}", escapeHtml(content.profil.nom))
-  .replaceAll("{{METIER}}", escapeHtml(content.profil.metier));
+  .replaceAll("{{NAME}}", escapeHtml(content.profile.name))
+  .replaceAll("{{JOB}}", escapeHtml(content.profile.job));
 
 // 3. Écrire le résultat dans dist/
 writeDist(html);

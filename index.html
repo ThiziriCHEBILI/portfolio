@@ -31,8 +31,24 @@
       </nav>
     </header>
     <main>
-      <h1>{{NAME}}</h1>
-      <p>{{JOB}}</p>
+      <section id="hero" class="hero">
+        <div class="hero__text">
+          <h1 class="hero__name">{{NAME}}</h1>
+          <p class="hero__job">{{JOB}}</p>
+          <p class="hero__tagline">{{TAGLINE}}</p>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn--secondary">Démarrer un projet</a>
+          </div>
+        </div>
+        <img
+          class="hero__logo"
+          src="assets/logos/logo.webp"
+          alt=""
+          width="420"
+          height="420"
+        />
+      </section>
     </main>
   </body>
 </html>

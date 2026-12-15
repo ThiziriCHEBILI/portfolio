@@ -9,5 +9,79 @@
     "J'ai découvert la programmation pendant mon **parcours universitaire en automatique**, conclu par un **Master 2 en automatique industrielle**. Je me suis ensuite formée au métier de **Développeur Web et Web Mobile** au sein du **GRETA du Limousin**, en partenariat avec **OpenClassrooms**.",
     "Mes expériences d'**assistante administrative**, puis de **cofondatrice** et **gérante** d'une école privée, où j'enseignais la **physique-chimie**, m'ont apporté un vrai sens de l'**organisation**, de la **communication** et de la **rigueur** : des qualités que je retrouve dans chaque projet.",
     "**Curieuse de nature**, je continue à me former en autonomie pour suivre les évolutions du web et enrichir mes compétences au quotidien."
+  ],
+
+  "skillsIntro": "De la conception d'interfaces modernes à la mise en place d'architectures serveur et de bases de données, je travaille sur l'ensemble de la chaîne technique pour donner vie à des sites et applications web complets.",
+
+  "skills": [
+    {
+      "title": "Front-end",
+      "items": [
+        { "name": "HTML5", "icon": "html5/html5-original" },
+        { "name": "CSS3", "icon": "css3/css3-original" },
+        { "name": "Sass / SCSS", "icon": "sass/sass-original" },
+        { "name": "JavaScript", "icon": "javascript/javascript-original" },
+        { "name": "React", "icon": "react/react-original" },
+        { "name": "TypeScript", "icon": "typescript/typescript-original" },
+        { "name": "Vite", "icon": "vitejs/vitejs-original" }
+      ]
+    },
+    {
+      "title": "Back-end",
+      "items": [
+        { "name": "Node.js", "icon": "nodejs/nodejs-original" },
+        { "name": "Express", "icon": "express/express-original" },
+        { "name": "PHP", "icon": "php/php-original" },
+        { "name": "Symfony", "icon": "symfony/symfony-original" },
+        { "name": "API REST" },
+        { "name": "Authentification JWT" }
+      ]
+    },
+    {
+      "title": "Bases de données",
+      "items": [
+        { "name": "MongoDB (NoSQL)", "icon": "mongodb/mongodb-original" },
+        { "name": "Mongoose", "icon": "mongoose/mongoose-original" },
+        { "name": "MongoDB Atlas", "icon": "mongodb/mongodb-original" },
+        { "name": "MySQL", "icon": "mysql/mysql-original" },
+        { "name": "Doctrine" }
+      ]
+    },
+    {
+      "title": "Outils",
+      "items": [
+        { "name": "Git / GitHub", "icon": "git/git-original" },
+        { "name": "Docker", "icon": "docker/docker-original" },
+        { "name": "Figma", "icon": "figma/figma-original" },
+        { "name": "VS Code", "icon": "vscode/vscode-original" },
+        { "name": "Notion", "icon": "notion/notion-original" },
+        { "name": "Postman", "icon": "postman/postman-original" },
+        { "name": "MySQL Workbench", "icon": "mysql/mysql-original" },
+        { "name": "ESLint", "icon": "eslint/eslint-original" }
+      ]
+    }
+  ],
+
+  "practices": [
+    {
+      "icon": "code",
+      "title": "Bonnes pratiques",
+      "text": "Architecture modulaire, code propre, structuré et commenté, versionné avec Git."
+    },
+    {
+      "icon": "accessibility",
+      "title": "Accessibilité",
+      "text": "Conception conforme aux standards d'accessibilité pour un web ouvert à tous."
+    },
+    {
+      "icon": "search",
+      "title": "SEO",
+      "text": "Structure sémantique, balises meta et optimisation technique pour maximiser la visibilité sur les moteurs de recherche."
+    },
+    {
+      "icon": "zap",
+      "title": "Performances",
+      "text": "Des pages légères et rapides pour garantir une expérience fluide sur mobile comme sur ordinateur."
+    }
   ]
 }

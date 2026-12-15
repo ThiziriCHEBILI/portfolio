@@ -190,3 +190,121 @@ body {
 .about__text strong {
   color: var(--violet);
 }
+/* ===== Compétences ===== */
+
+.section-intro {
+  max-width: 640px;
+  margin: -24px 0 40px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #5A6070;
+}
+
+.skills {
+  padding: 32px 96px;
+  background: #F8F9FB;
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.skills__card {
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skills__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(108, 74, 182, 0.15);
+}
+
+.skills__title {
+  margin: 0 0 16px;
+  font-family: var(--font-title);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--violet);
+}
+
+.skills__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--violet-light);
+  border-radius: 6px;
+}
+.practices {
+  display: flex;
+  gap: 12px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.practice {
+  flex: 1;
+  display: grid;
+  align-content: start;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 12px;
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+.practice:hover {
+  transform: translateY(-6px);
+  border-color: var(--orange);
+  box-shadow: 0 12px 24px rgba(108, 74, 182, 0.15);
+}
+
+.practice__icon {
+  display: inline-flex;
+  padding: 10px;
+  color: var(--violet);
+  background: var(--violet-light);
+  border-radius: 8px;
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.practice:hover .practice__icon {
+  transform: scale(1.1) rotate(-6deg);
+  color: var(--white);
+  background: var(--violet);
+}
+
+.practice__title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: #1E2939;
+  white-space: nowrap;
+}
+
+.practice__text {
+  grid-column: 1 / -1;
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5A6070;
+}

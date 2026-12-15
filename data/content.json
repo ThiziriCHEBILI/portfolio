@@ -83,5 +83,66 @@
       "title": "Performances",
       "text": "Des pages légères et rapides pour garantir une expérience fluide sur mobile comme sur ordinateur."
     }
+  ],
+
+  "projectsIntro": "Une sélection de projets concrets qui témoignent de mon approche technique, de mon souci du détail et de ma recherche de performance.",
+
+  "projects": [
+    {
+      "name": "NOVA",
+      "desc": "Plateforme de streaming : catalogue de films, séries et dessins animés, compte utilisateur, « Ma Liste » et reprise de lecture.",
+      "techs": ["React", "TypeScript", "Symfony", "MySQL"],
+      "image": "assets/images/projects/nova.webp",
+      "type": "Personnel",
+      "github": "https://github.com/ThiziriCHEBILI/projetStage"
+    },
+    {
+      "name": "Kasa",
+      "desc": "Application de location immobilière : pages responsive, routes dynamiques pour chaque logement et composants réutilisables.",
+      "techs": ["React", "React Router", "Sass"],
+      "image": "assets/images/projects/kasa.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/ProjetKasa"
+    },
+    {
+      "name": "Sophie Bluel",
+      "desc": "Portfolio d'architecte dynamique : galerie filtrée, connexion et gestion des photos via une API.",
+      "techs": ["JavaScript", "API REST", "HTML", "CSS"],
+      "image": "assets/images/projects/sophie.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/ProjetSophieBluel"
+    },
+    {
+      "name": "Booki",
+      "desc": "Intégration fidèle et responsive de la page d'accueil d'une agence de voyage, offrant une navigation fluide sur ordinateur, tablette et mobile.",
+      "techs": ["HTML", "CSS", "Figma"],
+      "image": "assets/images/projects/booki.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/projetbooki"
+    },
+    {
+      "name": "Nina Carducci",
+      "desc": "Audit, débogage et optimisation du site d'une photographe : performances de chargement, référencement naturel (SEO) et accessibilité.",
+      "techs": ["Lighthouse", "WAVE", "Schema.org", "DevTools"],
+      "image": "assets/images/projects/nina.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/Nina-Carducci-Dev"
+    },
+    {
+      "name": "Mon Vieux Grimoire",
+      "desc": "Back-end sécurisé d'un site de notation de livres : comptes utilisateurs, calcul des notes moyennes et optimisation automatique des images.",
+      "techs": ["Node.js", "Express", "MongoDB", "JWT"],
+      "image": "assets/images/projects/grimoire.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/mon-vieux-grimoire-backend"
+    },
+    {
+      "name": "Menu Maker",
+      "desc": "Gestion de projet d'une plateforme de menus pour restaurateurs : spécifications techniques, veille technologique et organisation agile.",
+      "techs": ["Notion", "Figma", "Feedly", "Agile"],
+      "image": "assets/images/projects/menu-maker.webp",
+      "type": "OpenClassrooms",
+      "github": "https://github.com/ThiziriCHEBILI/menu-maker-gestion-de-projet"
+    }
   ]
 }

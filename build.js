@@ -107,16 +107,42 @@ const practicesHtml = content.practices
   .map((practice) => renderPractice(practice))
   .join("\n");
 
+function renderProject(project) {
+  const image = project.image
+    ? `<img src="${escapeHtml(project.image)}" alt="Aperçu du projet ${escapeHtml(project.name)}" width="600" height="300" loading="lazy" />`
+    : "";
+  return `
+    <article class="project">
+      <div class="project__image">${image}</div>
+      <div class="project__body">
+        <h3 class="project__title">${escapeHtml(project.name)}</h3>
+        <p class="project__desc">${escapeHtml(project.desc)}</p>
+        <p class="project__techs">${project.techs.map((tech) => escapeHtml(tech)).join(" · ")}</p>
+        <a href="${escapeHtml(project.github)}" class="project__link" target="_blank" rel="noopener">
+          Voir sur GitHub<span class="sr-only"> du projet ${escapeHtml(project.name)}</span> →
+        </a>
+      </div>
+      <span class="project__badge ${project.type === "Personnel" ? "project__badge--perso" : ""}">${escapeHtml(project.type)}</span>
+    </article>
+  `;
+}
+
+const projectsHtml = content.projects
+  .map((project) => renderProject(project))
+  .join("\n");
+
 // 3. Remplir les trous
 html = html
   .replaceAll("{{NAME}}", escapeHtml(content.profile.name))
   .replaceAll("{{JOB}}", escapeHtml(content.profile.job))
   .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline))
-  .replaceAll("{{SKILLS_INTRO}}", escapeHtml(content.skillsIntro));
+  .replaceAll("{{SKILLS_INTRO}}", escapeHtml(content.skillsIntro))
+  .replaceAll("{{PROJECTS_INTRO}}", escapeHtml(content.projectsIntro));
 
 html = insert(html, "about", aboutHtml);
 html = insert(html, "skills", skillsHtml);
 html = insert(html, "practices", practicesHtml);
+html = insert(html, "projects", projectsHtml);
 
 // 4. Écrire le résultat dans dist/
 writeDist(html);

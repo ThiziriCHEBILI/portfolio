@@ -127,6 +127,16 @@ function renderProject(project) {
   `;
 }
 
+function renderJourneyItem(item) {
+  return `
+    <li class="timeline__item">
+      <p class="timeline__date">${escapeHtml(item.date)}</p>
+      <h3 class="timeline__title">${escapeHtml(item.title)}</h3>
+      <p class="timeline__place">${escapeHtml(item.place)}</p>
+      <p class="timeline__text">${escapeHtml(item.text)}</p>
+    </li>`;
+}
+
 const projectsHtml = content.projects
   .map((project) => renderProject(project))
   .join("\n");
@@ -137,12 +147,14 @@ html = html
   .replaceAll("{{JOB}}", escapeHtml(content.profile.job))
   .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline))
   .replaceAll("{{SKILLS_INTRO}}", escapeHtml(content.skillsIntro))
-  .replaceAll("{{PROJECTS_INTRO}}", escapeHtml(content.projectsIntro));
+  .replaceAll("{{PROJECTS_INTRO}}", escapeHtml(content.projectsIntro))
+  .replaceAll("{{JOURNEY_INTRO}}", escapeHtml(content.journeyIntro));
 
 html = insert(html, "about", aboutHtml);
 html = insert(html, "skills", skillsHtml);
 html = insert(html, "practices", practicesHtml);
 html = insert(html, "projects", projectsHtml);
+html = insert(html, "journey", content.journey.map(renderJourneyItem).join(""));
 
 // 4. Écrire le résultat dans dist/
 writeDist(html);

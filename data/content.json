@@ -144,5 +144,40 @@
       "type": "OpenClassrooms",
       "github": "https://github.com/ThiziriCHEBILI/menu-maker-gestion-de-projet"
     }
+  ],
+
+  "journeyIntro": "De l'automatique industrielle à l'entrepreneuriat, jusqu'au développement web : chaque étape a renforcé mon sens de l'analyse et mon adaptabilité.",
+
+  "journey": [
+    {
+      "date": "2026",
+      "title": "Titre Professionnel Développeur Web et Web Mobile",
+      "place": "GRETA du Limousin, en partenariat avec OpenClassrooms",
+      "text": "Réalisation de projets web complets, de la maquette responsive jusqu'à la création d'API sécurisées et l'optimisation des performances."
+    },
+    {
+      "date": "2021 – 2024",
+      "title": "Cofondatrice et gérante d'une école privée · Enseignante en physique-chimie",
+      "place": "Le Château du Savoir, Algérie",
+      "text": "Gestion globale de la structure, management d'équipe, planification et transmission pédagogique de concepts techniques."
+    },
+    {
+      "date": "2019 – 2021",
+      "title": "Assistante administrative",
+      "place": "Maatkas School, Algérie",
+      "text": "Structuration du suivi administratif, gestion des outils numériques et coordination des échanges internes et externes."
+    },
+    {
+      "date": "2019",
+      "title": "Master 2 Automatique industrielle",
+      "place": "Université Mouloud Mammeri, Algérie",
+      "text": "Projet de fin d'études : développement d'un système de tri automatisé piloté par microcontrôleur."
+    },
+    {
+      "date": "2017",
+      "title": "Licence Génie électrique et informatique",
+      "place": "Université Mouloud Mammeri, Algérie",
+      "text": "Bases solides en programmation, logique informatique et systèmes électroniques."
+    }
   ]
 }

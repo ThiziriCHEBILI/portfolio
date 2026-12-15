@@ -9,6 +9,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="assets/script/script.js" defer></script>
   </head>
   <body>
     <header class="header">
@@ -76,6 +77,26 @@
         <p class="section-intro">{{PROJECTS_INTRO}}</p>
         <div class="projects__grid">
           <!-- @projects -->
+        </div>
+      </section>
+      <section id="journey" class="journey">
+        <h2 class="section-title">Mon parcours</h2>
+        <p class="section-intro">{{JOURNEY_INTRO}}</p>
+        <ol class="timeline">
+          <!-- @journey -->
+        </ol>
+        <div class="journey__cv reveal">
+          <p class="journey__cv-text">
+            Envie d'en savoir plus sur mon parcours ? Retrouvez toutes mes
+            expériences dans mon CV.
+          </p>
+          <a
+            class="btn btn--primary"
+            href="assets/cv/cv-thiziri-sahel.pdf"
+            target="_blank"
+            rel="noopener"
+            >Voir mon CV<span class="sr-only"> (PDF, nouvel onglet)</span></a
+          >
         </div>
       </section>
     </main>

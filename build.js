@@ -32,25 +32,91 @@ function escapeHtml(text) {
     .replaceAll("'", "&#39;");
 }
 
+// Remplacer un repère <!-- @nom --> (arrête le build s'il manque)
+function insert(html, marker, content) {
+  const tag = `<!-- @${marker} -->`;
+  if (!html.includes(tag)) {
+    console.error(`Repère introuvable dans index.html : ${tag}`);
+    process.exit(1);
+  }
+  return html.replace(tag, content);
+}
+
 // 1. Lire les données et le modèle
 const content = readJsonFile(path.join(__dirname, "data", "content.json"));
 let html = readTextFile(path.join(__dirname, "index.html"));
 
+// 2. Fabriquer le HTML de chaque section
+function renderParagraph(paragraph) {
+  const text = escapeHtml(paragraph).replace(
+    /\*\*(.+?)\*\*/g,
+    "<strong>$1</strong>",
+  );
+  return `<p>${text}</p>`;
+}
+
 const aboutHtml = content.about
-  .map(
-    (paragraph) =>
-      "<p>" +
-      escapeHtml(paragraph).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") +
-      "</p>",
-  )
+  .map((paragraph) => renderParagraph(paragraph))
   .join("\n");
 
-// 2. Remplir les trous
+function renderSkill(skill) {
+  const iconUrl = `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}.svg`;
+  const image = skill.icon
+    ? `<img src="${iconUrl}" alt="" width="18" height="18" loading="lazy" />`
+    : "";
+  return `<li class="skills__tag">${image}${escapeHtml(skill.name)}</li>`;
+}
+
+function renderSkillGroup(group) {
+  const tags = group.items.map((skill) => renderSkill(skill)).join("");
+  return `
+    <article class="skills__card">
+      <h3 class="skills__title">${escapeHtml(group.title)}</h3>
+      <ul class="skills__list">${tags}</ul>
+    </article>
+  `;
+}
+
+const skillsHtml = content.skills
+  .map((group) => renderSkillGroup(group))
+  .join("\n");
+
+const icons = {
+  code: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
+  accessibility:
+    '<circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/>',
+  search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  zap: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+};
+
+function renderIcon(name) {
+  return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
+}
+
+function renderPractice(practice) {
+  return `
+    <li class="practice">
+      <span class="practice__icon">${renderIcon(practice.icon)}</span>
+      <h3 class="practice__title">${escapeHtml(practice.title)}</h3>
+      <p class="practice__text">${escapeHtml(practice.text)}</p>
+    </li>
+  `;
+}
+
+const practicesHtml = content.practices
+  .map((practice) => renderPractice(practice))
+  .join("\n");
+
+// 3. Remplir les trous
 html = html
   .replaceAll("{{NAME}}", escapeHtml(content.profile.name))
   .replaceAll("{{JOB}}", escapeHtml(content.profile.job))
   .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline))
-  .replaceAll("{{ABOUT}}", aboutHtml);
+  .replaceAll("{{SKILLS_INTRO}}", escapeHtml(content.skillsIntro));
 
-// 3. Écrire le résultat dans dist/
+html = insert(html, "about", aboutHtml);
+html = insert(html, "skills", skillsHtml);
+html = insert(html, "practices", practicesHtml);
+
+// 4. Écrire le résultat dans dist/
 writeDist(html);

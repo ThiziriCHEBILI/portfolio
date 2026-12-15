@@ -3,5 +3,11 @@
     "name": "Thiziri SAHEL",
     "job": "Développeuse Web",
     "tagline": "Je conçois des sites web clairs, accessibles et responsives, construits avec rigueur et un vrai souci du détail."
-  }
+  },
+  "about": [
+    "**Passionnée par la programmation**, j'aime voir une idée prendre vie à l'écran, ligne de code après ligne de code. Aujourd'hui, je mets cette passion au service du **web** : je crée des sites **clairs, rapides et accessibles**, pensés pour offrir la meilleure expérience à chaque visiteur.",
+    "J'ai découvert la programmation pendant mon **parcours universitaire en automatique**, conclu par un **Master 2 en automatique industrielle**. Je me suis ensuite formée au métier de **Développeur Web et Web Mobile** au sein du **GRETA du Limousin**, en partenariat avec **OpenClassrooms**.",
+    "Mes expériences d'**assistante administrative**, puis de **cofondatrice** et **gérante** d'une école privée, où j'enseignais la **physique-chimie**, m'ont apporté un vrai sens de l'**organisation**, de la **communication** et de la **rigueur** : des qualités que je retrouve dans chaque projet.",
+    "**Curieuse de nature**, je continue à me former en autonomie pour suivre les évolutions du web et enrichir mes compétences au quotidien."
+  ]
 }

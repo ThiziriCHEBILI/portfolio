@@ -36,11 +36,21 @@ function escapeHtml(text) {
 const content = readJsonFile(path.join(__dirname, "data", "content.json"));
 let html = readTextFile(path.join(__dirname, "index.html"));
 
+const aboutHtml = content.about
+  .map(
+    (paragraph) =>
+      "<p>" +
+      escapeHtml(paragraph).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") +
+      "</p>",
+  )
+  .join("\n");
+
 // 2. Remplir les trous
 html = html
   .replaceAll("{{NAME}}", escapeHtml(content.profile.name))
   .replaceAll("{{JOB}}", escapeHtml(content.profile.job))
-  .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline));
+  .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline))
+  .replaceAll("{{ABOUT}}", aboutHtml);
 
 // 3. Écrire le résultat dans dist/
 writeDist(html);

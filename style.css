@@ -425,7 +425,7 @@ body {
 
 /* ===== Parcours ===== */
 .journey {
-  padding: 80px 96px;
+  padding: 32px 96px;
   background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
 }
 
@@ -523,4 +523,80 @@ body {
     transform: none;
     transition: none;
   }
+}
+/* ===== Contact ===== */
+.contact {
+  padding: 32px 96px;
+  background-color: var(--bg-light);
+}
+
+.contact__content {
+  display: flex;
+  align-items: center;
+  gap:  254px;
+  margin-top: 32px;
+  align-items: center;
+}
+
+.contact__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  color: var(--text-light);
+}
+
+.contact__list i {
+  width: 20px;
+  margin-right: 8px;
+  color: var(--violet);
+}
+
+.contact__list a {
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+.contact__list a:hover {
+  color: var(--violet);
+}
+
+.contact__subtitle {
+  margin: 0 0 16px;
+  font-family: var(--font-title);
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--title);
+}
+
+.contact__socials {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+}
+
+.contact__social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  background-color: var(--white);
+  border: 1px solid var(--violet-border);
+  border-radius: 12px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.contact__social:hover {
+  transform: translateY(-4px);
+  border-color: var(--violet);
+}
+
+.contact__social i {
+  font-size: 28px;
+  color: var(--title);
 }

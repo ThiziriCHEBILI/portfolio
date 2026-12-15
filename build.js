@@ -148,7 +148,8 @@ html = html
   .replaceAll("{{TAGLINE}}", escapeHtml(content.profile.tagline))
   .replaceAll("{{SKILLS_INTRO}}", escapeHtml(content.skillsIntro))
   .replaceAll("{{PROJECTS_INTRO}}", escapeHtml(content.projectsIntro))
-  .replaceAll("{{JOURNEY_INTRO}}", escapeHtml(content.journeyIntro));
+  .replaceAll("{{JOURNEY_INTRO}}", escapeHtml(content.journeyIntro))
+  .replaceAll("{{CONTACT_TEXT}}", escapeHtml(content.contactText));
 
 html = insert(html, "about", aboutHtml);
 html = insert(html, "skills", skillsHtml);

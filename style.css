@@ -7,10 +7,9 @@
   --orange: #FF8C42;
   --orange-text: #A64B12;
   --orange-light: #FFF1E6;
+  --orange-soft: #FFD9BD;
   --text: #2B2B2B;
   --white: #FFFFFF;
-  --gradient-start: #F3EEFF;
-  --gradient-end: #FFF4EC;
   --text-light: #5A6070;
   --title: #1E2939;
   --bg-light: #F8F9FB;
@@ -33,6 +32,16 @@ body {
   margin: 0;
   font-family: var(--font-text);
   color: var(--text);
+}
+
+/* ===== Marges des sections ===== */
+.hero,
+.about,
+.skills,
+.projects,
+.journey,
+.contact {
+ padding: 32px 96px;
 }
 
 /* ===== Header ===== */
@@ -69,7 +78,7 @@ body {
 }
 
 .header__list a:hover {
-  color: var(--orange);
+  color: var(--orange-soft);
   border-bottom-color: var(--orange);
 }
 
@@ -78,7 +87,6 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 32px 96px;
   background: var(--bg-light);
 }
 
@@ -148,6 +156,19 @@ body {
   background: var(--violet-light);
 }
 
+/* ===== Focus clavier ===== */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 3px;
+}
+
+.header a:focus-visible,
+.header button:focus-visible,
+.footer a:focus-visible {
+  outline-color: var(--white);
+}
+
 /* ===== Titres de section ===== */
 .section-title {
   display: inline-block;
@@ -162,7 +183,6 @@ body {
 
 /* ===== À propos ===== */
 .about {
-  padding: 32px 96px;
   background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
 }
 
@@ -208,7 +228,6 @@ body {
 }
 
 .skills {
-  padding: 32px 96px;
   background: var(--bg-light);
 }
 
@@ -259,7 +278,8 @@ body {
   border-radius: 6px;
 }
 .practices {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 12px;
   margin: 48px 0 0;
   padding: 0;
@@ -328,7 +348,6 @@ body {
 
 /* ===== Projets ===== */
 .projects {
-  padding: 32px 96px;
   background: var(--white);
 }
 
@@ -425,7 +444,6 @@ body {
 
 /* ===== Parcours ===== */
 .journey {
-  padding: 32px 96px;
   background: linear-gradient(135deg, var(--violet-light), var(--orange-light));
 }
 
@@ -505,37 +523,23 @@ body {
   font-weight: 600;
   color: var(--title);
 }
-/* ===== Animation au scroll ===== */
-.reveal {
-  opacity: 0;
-  transform: translateY(80px);
-  transition: opacity 1.2s ease, transform 1.2s ease;
-}
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
+/* ===== Réduire les animations ===== */
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
+  html {
+    scroll-behavior: auto;
   }
 }
 /* ===== Contact ===== */
 .contact {
-  padding: 32px 96px;
   background-color: var(--bg-light);
 }
 
 .contact__content {
   display: flex;
   align-items: center;
-  gap:  254px;
+  gap:  248px;
   margin-top: 32px;
-  align-items: center;
 }
 
 .contact__list {
@@ -714,6 +718,11 @@ body {
 
   .footer {
     padding: 40px 40px 20px;
+  }
+  
+  .hero__logo {
+    width: 280px;
+    height: auto;
   }
 
   .hero__name {

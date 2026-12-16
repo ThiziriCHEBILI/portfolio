@@ -1,8 +1,8 @@
 {
   "name": "portfolio",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist.js",
+  "description": "Portfolio de Thiziri SAHEL, développeuse web",
+  "main": "build.js",
   "scripts": {
     "build": "node build.js",
     "dev": "node --watch-path=data --watch-path=index.html --watch-path=style.css build.js"
@@ -12,8 +12,8 @@
     "url": "git+https://github.com/ThiziriCHEBILI/portfolio.git"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Thiziri SAHEL",
+  "license": "UNLICENSED",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/ThiziriCHEBILI/portfolio/issues"

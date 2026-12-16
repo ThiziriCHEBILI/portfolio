@@ -25,7 +25,16 @@
           height="56"
         />
       </a>
-      <nav class="header__nav" aria-label="Navigation principale">
+      <button
+        class="header__menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Ouvrir le menu"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav class="header__nav" id="menu" aria-label="Navigation principale">
         <ul class="header__list">
           <li><a href="#about">À propos</a></li>
           <li><a href="#skills">Compétences</a></li>

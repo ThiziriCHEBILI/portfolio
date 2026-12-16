@@ -691,3 +691,170 @@ body {
 .legal__back i {
   margin-right: 8px;
 }
+
+/* ===== Responsive : menu ===== */
+.header__menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 28px;
+  cursor: pointer;
+}
+/* ===== Responsive : tablette ===== */
+@media (max-width: 1024px) {
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .journey,
+  .contact {
+    padding: 32px 40px;
+  }
+
+  .footer {
+    padding: 40px 40px 20px;
+  }
+
+  .hero__name {
+    font-size: 56px;
+  }
+
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .practices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact__content {
+    gap: 80px;
+  }
+}
+
+/* ===== Responsive : mobile ===== */
+@media (max-width: 768px) {
+  /* Menu */
+  .header {
+    padding: 12px 20px;
+  }
+
+  .header__menu-btn {
+    display: block;
+  }
+
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(90deg, var(--violet-deep), var(--violet));
+  }
+
+  .header__nav.is-open {
+    display: block;
+  }
+
+  .header__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 0;
+  }
+
+  /* Marges des sections */
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .journey,
+  .contact {
+    padding: 32px 20px;
+  }
+
+  .footer {
+    padding: 32px 20px 16px;
+  }
+
+  /* Hero */
+  .hero__name {
+    font-size: 44px;
+  }
+
+  .hero__job {
+    font-size: 26px;
+  }
+
+  .hero__tagline {
+    font-size: 16px;
+  }
+
+  .hero__buttons {
+    gap: 12px;
+  }
+
+  .hero__buttons .btn {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .hero__logo {
+    display: none;
+  }
+
+  /* Titres */
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  /* À propos */
+  .about__content {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  /* Compétences */
+  .skills__grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .practices {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  /* Projets */
+  .projects__grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .project__title {
+    white-space: normal;
+  }
+
+  /* Parcours */
+  .journey__cv {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  /* Contact */
+  .contact__content {
+    flex-wrap: wrap;
+    gap: 24px 80px;
+  }
+
+  /* Footer */
+  .footer__content {
+    flex-direction: column;
+    gap: 24px;
+  }
+}

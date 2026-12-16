@@ -159,3 +159,15 @@ html = insert(html, "journey", content.journey.map(renderJourneyItem).join(""));
 
 // 4. Écrire le résultat dans dist/
 writeDist(html);
+// Copier les pages légales dans dist
+const legalPages = [
+  "mentions-legales.html",
+  "politique-de-confidentialite.html",
+];
+
+legalPages.forEach((page) => {
+  fs.copyFileSync(
+    path.join(__dirname, page),
+    path.join(__dirname, "dist", page),
+  );
+});

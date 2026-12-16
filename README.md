@@ -2,7 +2,7 @@
 
 Portfolio de développeuse web, réalisé dans le cadre du **Titre Professionnel Développeur Web et Web Mobile** (GRETA du Limousin × OpenClassrooms).
 
-🔗 **Site en ligne :** https://ton-site.netlify.app (à remplacer par la vraie adresse)
+🔗 **Site en ligne :** https://thiziri-sahel.netlify.app
 
 ## Présentation
 

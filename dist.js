@@ -12,6 +12,16 @@ function writeDist(html) {
     path.join(__dirname, "style.css"),
     path.join(distDir, "style.css"),
   );
+  
+  // Pages légales
+  const legalPages = [
+    "mentions-legales.html",
+    "politique-de-confidentialite.html",
+  ];
+
+  legalPages.forEach((page) => {
+    fs.copyFileSync(path.join(__dirname, page), path.join(distDir, page));
+  });
 
   if (fs.existsSync(path.join(__dirname, "assets"))) {
     fs.cpSync(path.join(__dirname, "assets"), path.join(distDir, "assets"), {
